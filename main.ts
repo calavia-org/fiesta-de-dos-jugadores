@@ -1,4 +1,4 @@
-controller.player2.onButtonEvent(ControllerButton.A, ControllerButtonEvent.Pressed, function () {
+controller.player2.onButtonEvent(ControllerButton.Left, ControllerButtonEvent.Pressed, function () {
     info.player2.changeScoreBy(1)
     myMouse2.setImage(assets.image`mouse2-down`)
     scaling.scaleByPixels(myBalloon2, 1, ScaleDirection.Uniformly, ScaleAnchor.Bottom)
@@ -14,7 +14,7 @@ controller.A.onEvent(ControllerButtonEvent.Released, function () {
 sprites.onOverlap(SpriteKind.Player, SpriteKind.Booth, function (sprite, otherSprite) {
     carnival.onGameOverExpanded(carnival.WinTypes.Multi)
 })
-controller.player2.onButtonEvent(ControllerButton.A, ControllerButtonEvent.Released, function () {
+controller.player2.onButtonEvent(ControllerButton.Left, ControllerButtonEvent.Released, function () {
     myMouse2.setImage(assets.image`mouse2-up`)
 })
 let myMouse2: Sprite = null
